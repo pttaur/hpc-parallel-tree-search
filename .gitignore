@@ -1,0 +1,25 @@
+bin/
+logs/*.out
+logs/*.err
+__pycache__/
+*.pyc
+
+# LaTeX auxiliary files
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.synctex.gz
+report/*.fls
+report/*.fdb_latexmk
+
+# LaTeX auxiliary files (report-diploma)
+report-diploma/*.aux
+report-diploma/*.log
+report-diploma/*.out
+report-diploma/*.toc
+report-diploma/*.bcf
+report-diploma/*.blg
+report-diploma/*.run.xml
+report-diploma/*.synctex.gz
+report-diploma/sections/*.aux

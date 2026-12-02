@@ -1,0 +1,5 @@
+# Зависимости Python-части (устанавливать на кластере после module load ...):
+#   python3 -m pip install --user -r requirements.txt
+# mpi4py должен собираться/ставиться под тот же MPI, что и mpicc/mpirun.
+mpi4py>=4.0
+matplotlib>=3.7
